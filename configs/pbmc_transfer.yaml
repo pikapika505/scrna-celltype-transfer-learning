@@ -1,0 +1,26 @@
+# Experiment config (will be used by train/eval scripts)
+seed: 0
+
+# Data / preprocessing
+n_hvg: 2000
+n_pcs: 50
+
+# Model
+hidden_dims: [256, 128]
+dropout: 0.2
+
+# Training
+lr: 0.001
+batch_size: 512
+epochs: 50
+weight_decay: 0.0001
+
+# Domain adaptation (CORAL)
+use_coral: true
+lambda_coral: 0.5
+
+# Unknown rejection thresholds to evaluate
+unknown_thresholds: [0.4, 0.5, 0.6, 0.7, 0.8, 0.9]
+
+# Output
+run_dir: runs

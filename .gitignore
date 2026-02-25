@@ -1,0 +1,26 @@
+# data + outputs
+data/*
+!data/README.md
+runs/
+*.h5ad
+*.mtx
+*.csv
+*.tsv
+*.parquet
+
+# python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+.env
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

@@ -1,0 +1,19 @@
+name: scrna-transfer
+channels:
+  - conda-forge
+  - pytorch
+dependencies:
+  - python=3.11
+  - pip
+  - numpy
+  - pandas
+  - scipy
+  - scikit-learn
+  - matplotlib
+  - pyyaml
+  - anndata
+  - scanpy
+  - pytorch
+  - cpuonly
+  - pip:
+      - tqdm
